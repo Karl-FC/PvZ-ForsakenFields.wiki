@@ -1,0 +1,157 @@
+# Implemented Plants
+
+## //DAY
+0) PEASHOOTER    
+1) SUNSHROOM     // 1-1
+2) CHERRYBOMB    // 1-2
+3) WALLNUT       // 1-3
+4) POTATOMINE    // 1-5
+5) SLOWPEA       // 1-6
+6) SCAREDYSHROOM // 1-7
+7) SOULPEA       // 1-8
+
+## //NIGHT
+8) PUFFSHROOM    // 1-10
+9) SUNFLOWER// 2-1
+10) NOMMER      // 2-2
+11) GRAVEBUSTER  // 2-3
+12) (Iceberg Lettuce) // 2-5
+13) TALLNUT      // 2-6
+14) TWOPEATER    // 2-7
+15) HYPNOSHROOM  // 2-8
+
+## //POOL
+16) LILYPAD      // 2-10
+17) SQUASH   // 3-1
+18) FUMESHROOM   // 3-2
+19) TANGLEKELP   // 3-3
+20) BLOVER       // 3-5
+21) SPIKEWEED    // 3-6
+22) REPEATER     // 3-7
+23) ICESHROOM    // 3-8
+
+## //FOG
+24) SEASHROOM    // 3-10
+25) CABBAGEPULT  // 4-1
+26) GARLIC       // 4-2
+27) PLANTERN     // 4-3
+28) SPLITPEA     // 4-5
+29) MELONPULT    // 4-6
+30) PUMPKINSHELL // 4-7
+31) MAGNETSHROOM // 4-8
+
+## //ROOF
+32) KERNELPULT   // 4-10
+33) FLOWERPOT    // 5-1
+34) CACTUS       // 5-2
+35) INSTANT_COFFEE // 5-3
+36) TORCHWOOD    // 5-5
+37) UMBRELLA     // 5-6
+38) MARIGOLD     // 5-7
+39) DOOMSHROOM   // 5-8
+
+## //SHOP
+40) GATLINGPEA   
+41) TWINSUNFLOWER 
+42) GLOOMSHROOM  
+43) CATTAIL
+44) WINTERMELON
+45) GOLD_MAGNET
+46) SPIKEROCK
+47) COBCANNON
+
+### More Premiums (not yet available on shop)
+48) JALAPENO
+49) SNOWPEA
+50) STARFRUIT
+51) THREEPEATER
+52) IMITATER
+
+// 53) NUM_SEEDS_IN_CHOOSER
+
+
+
+
+***
+# Planned Plant List
+
+## //DAY
+0) Cabbage-Shooter    
+1) SUNSHROOM
+2) Iceberg Lettuce
+3) TALLNUT
+4) POTATOMINE
+5) Slow pollen
+6) SCAREDYSHROOM
+7) Deadpea
+
+## //NIGHT
+8) Tuff-shroom
+9) Dessert Willow
+10) Unsplit Pea
+11) GRAVEBUSTER
+12) Twopeater
+13) Nommer
+14) Giant Wallnut
+15) CHERRYBOMB
+
+## //POOL
+16) LILYPAD
+17) SUNFLOWER
+18) FUMESHROOM
+19) TANGLEKELP
+20) BLOVER
+21) SPIKEWEED
+22) JALAPENO
+23) Primal Wallnut
+
+## //FOG
+24) Spikerush
+25) KERNELPULT
+26) Explode-O-nut
+27) Howitzer Hibiscus
+28) 
+29) MELONPULT
+30) PUMPKIN
+31) MAGNETSHROOM
+
+## //ROOF
+32) TWINSUNFLOWER
+33) FLOWERPOT
+34) CACTUS
+35) GARLIC
+36) 
+37) WINTERMELON
+38) ICESHROOM
+39) Poison-Pult
+
+## //SHOP
+40) GATLINGPEA   
+41) Triplet Sunflower 
+42) GLOOMSHROOM  
+43) CATTAIL
+44) HYPNOSHROOM
+45) GOLD_MAGNET
+46) SPIKEROCK
+47) COBCANNON
+
+### More Premiums
+* SNOWPEA
+* STARFRUIT
+* MARIGOLD
+* DOOMSHROOM
+* INSTANT_COFFEE
+* PLANTERN
+* UMBRELLA
+* Seashroom
+* SPLITPEA
+* CHOMPER
+* REPEATER
+* TORCHWOOD
+* Chillwood
+* Glowshroom
+
+52) IMITATER
+
+
+// 53) NUM_SEEDS_IN_CHOOSER

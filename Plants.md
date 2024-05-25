@@ -1,14 +1,14 @@
 # DAY
 
 ### 0) PeaShooter
-`[PEASHOOTER_DESCRIPTION]
-Peashooters are your first line of defense. They shoot peas at attacking zombies.
-{SHORTLINE}
-{KEYWORD}Damage:{STAT} normal
-{SHORTLINE}
-{FLAVOR}How can a single plant grow and shoot so many peas so quickly? Peashooter says, 
-"Hard work, commitment, and a healthy, well-balanced breakfast of sunlight and high-fiber 
-carbon dioxide make it all possible."`
+> [PEASHOOTER_DESCRIPTION]
+> Peashooters are your first line of defense. They shoot peas at attacking zombies.
+> {SHORTLINE}
+> {KEYWORD}Damage:{STAT} normal
+> {SHORTLINE}
+> {FLAVOR}How can a single plant grow and shoot so many peas so quickly? Peashooter says, 
+> "Hard work, commitment, and a healthy, well-balanced breakfast of sunlight and high-fiber 
+> carbon dioxide make it all possible."
 
 
 ### 1) SUNSHROOM
